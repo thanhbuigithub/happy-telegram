@@ -1,0 +1,29 @@
+{
+  "name": "happy-telegram",
+  "version": "0.1.0",
+  "description": "Telegram Bot client for Happy agent platform",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc --noEmit",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "grammy": "^1.31.0",
+    "@slopus/happy-wire": "^0.1.0",
+    "socket.io-client": "^4.8.1",
+    "tweetnacl": "^1.0.3",
+    "@stablelib/base64": "^2.0.1",
+    "@stablelib/hex": "^2.0.1",
+    "axios": "^1.13.2",
+    "zod": "3.25.76",
+    "@paralleldrive/cuid2": "^2.2.2"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "tsx": "^4.20.6",
+    "@types/node": ">=20"
+  }
+}
